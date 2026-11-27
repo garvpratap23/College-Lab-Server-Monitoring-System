@@ -1,0 +1,19 @@
+# Editor swap and backup files
+*.swp
+*.swo
+*~
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Credentials and secrets — never commit passwords or tokens
+*.secret
+*.key
+*.pem
+
+# Temporary files
+*.tmp
+*.log
