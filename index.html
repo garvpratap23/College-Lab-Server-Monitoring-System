@@ -3,13 +3,150 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>College Lab Test Service</title>
+  <title>LPU Lab Portal - Student Login</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Segoe UI, Arial, sans-serif;
+      background: #f0f2f5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .login-box {
+      background: #fff;
+      width: 380px;
+      padding: 40px 35px 30px;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+    }
+
+    .login-box h1 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #333;
+      text-align: center;
+      margin-bottom: 6px;
+    }
+
+    .login-box p.subtitle {
+      font-size: 13px;
+      color: #777;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 6px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus {
+      border-color: #e44d26;
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 11px;
+      background: #e44d26;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 500;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+
+    .btn-login:hover {
+      background: #c9391a;
+    }
+
+    .forgot {
+      display: block;
+      text-align: center;
+      margin-top: 16px;
+      font-size: 12px;
+      color: #888;
+    }
+
+    .forgot a {
+      color: #e44d26;
+      text-decoration: none;
+    }
+
+    footer {
+      margin-top: 24px;
+      font-size: 11px;
+      color: #aaa;
+    }
+
+    .server-status {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 12px;
+      color: #6a6;
+    }
+
+    .server-status span {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      background: #5a5;
+      border-radius: 50%;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
+  </style>
 </head>
 <body>
-  <main>
-    <h1>College Lab Test Service</h1>
-    <p>Status: available</p>
-    <p>This local page represents a service used in the lab server monitoring demonstration.</p>
-  </main>
+
+  <div class="login-box">
+    <h1>LPU Lab Portal</h1>
+    <p class="subtitle">College Computer Lab Access</p>
+
+    <form action="#" method="post">
+      <div class="form-group">
+        <label for="uid">Registration Number</label>
+        <input type="text" id="uid" name="uid" placeholder="e.g. 12315700" required>
+      </div>
+
+      <div class="form-group">
+        <label for="pass">Password</label>
+        <input type="password" id="pass" name="pass" placeholder="Enter your password" required>
+      </div>
+
+      <button type="submit" class="btn-login">Sign In</button>
+    </form>
+
+    <p class="forgot">Having trouble? <a href="#">Contact Lab Admin</a></p>
+
+    <div class="server-status">
+      <span></span> Server Online
+    </div>
+  </div>
+
+  <footer>&copy; 2026 Lovely Professional University</footer>
+
 </body>
 </html>
